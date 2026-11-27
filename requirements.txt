@@ -1,0 +1,10 @@
+# Librerie usate dall'app. Installale con:  python -m pip install -r requirements.txt
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.50
+streamlit>=1.50
+plotly>=5.24
+scikit-learn>=1.5
+statsmodels>=0.14
+anthropic>=2.14
+pytest>=8.0
